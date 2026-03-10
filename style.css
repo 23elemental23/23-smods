@@ -1,0 +1,281 @@
+body{
+    background-image: url("./Blambit23.png");
+    background-size: 200px;
+}
+
+#linelink
+{
+    grid-area: linelink;
+    background-color: #0000008A;
+    color: #FFFFFF;
+    border: solid;
+    border-radius: 20px;
+}
+#img3
+{
+    grid-area: img3;
+    background-color: #0000008A;
+    color: #FFFFFF;
+    border: solid;
+    border-radius: 20px;
+}
+#img4
+{
+    grid-area: img4;
+    background-color: #0000008A;
+    color: #FFFFFF;
+    border: solid;
+    border-radius: 20px;
+}
+#sparklink
+{
+    grid-area: sparklink;
+    background-color: #0000008A;
+    color: #FFFFFF;
+    border: solid;
+    border-radius: 20px;
+}
+#img2
+{
+    grid-area: img2;
+    background-color: #0000008A;
+    color: #FFFFFF;
+    border: solid;
+    border-radius: 20px;
+}
+#img1
+{
+    grid-area: img1;
+    background-color: #0000008A;
+    color: #FFFFFF;
+    border: solid;
+    border-radius: 20px;
+}
+footer{
+    color: #C0C0C0;
+    grid-area: foot;
+}
+nav{
+    grid-area: navi; /*hey listen*/
+    color: #FF00FF;
+}
+nav a{
+    color: #ff699b;
+}
+
+.resize{
+
+    color: #FFFFFF;
+    background-color: #00000060;
+    border: #FFFFFF 10px solid;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 30px;
+    grid-template-areas: 
+    "linelink img3 img4"
+    "sparklink img2 img1";
+    width: 98.5%;
+    height: 98vh;
+    
+}
+
+@media screen and (width < 1100px){
+    
+    .resize{
+
+        color: #ffffff;
+        background-color: #000000B0;
+        border: #FFFFFF 10px solid;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 2fr 2fr;
+        gap: 20px;
+        grid-template-areas: 
+        "linelink sparklink"
+        "img3 img2"
+        "img4 img1";
+        width: 95vw;
+        height: 98vh;
+    }
+    img, #img1, #img2, #img3, #img4{
+        max-width: 140px;
+        max-height: 140px;
+    }
+}
+
+#end{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    grid-template-areas:
+    "navi foot";
+}
+
+
+
+div{
+    color: #FFFFFF;
+}
+
+img{
+    max-height: 400px;
+    max-width: 400px;
+}
+
+#image{
+    background-image: url("./BlambitExtra.png");
+    
+    background-size: 100px;
+    grid-area: im;
+}
+
+#main{
+    grid-area: ma;
+}
+
+#head{
+    background-image: url("./BlambitExtra.png");
+    background-size: 100px;
+    grid-area: he;
+}
+#links{
+    background-image: url("./BlambitExtra.png");
+    background-size: 100px;
+    grid-area: ln;
+}
+a{
+    color:#9f39ff;
+}
+
+#extraspace{
+    margin-top: 80px;
+}
+
+nav p{
+    color: #D0D0D0;
+    width: 390px;
+}
+#main p
+{
+    
+    width: 900px;
+}
+
+#gridy{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: 1fr 2fr 0.1fr;
+    grid-template-areas: "im he" "ln ma" "ln foot";
+    width: 100vw;
+    height: 97vh;
+}
+
+@media screen and (width < 1100px)
+{
+    #gridy{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 0.3fr 0.6fr 1fr 0.5fr 0.2fr;
+        grid-template-areas:
+        "im"
+        "he"
+        "ma"
+        "ln"
+        "foot";
+        width: 95vw;
+        height: 100vh;
+    }
+    img{
+    max-height: 350px;
+    max-width: 350px;
+    }
+
+}
+
+
+
+
+
+
+#beforelist{
+    grid-area: instHead;
+}
+#steps{
+    grid-area: instSteps;
+    color: #FFFF00;
+    padding-right: 50px;
+}
+#steps li a{
+    grid-area: instSteps;
+    color: #ffba51;
+
+}
+#deco
+{
+    grid-area: instDeco;
+    background-image: url("./BlambitExtra.png");
+    background-size: 100px;
+    /* display: none; */
+}
+#deco2
+{
+    grid-area: instDeco2;
+    
+    background-image: url("./BlambitExtra.png");
+    background-size: 100px;
+}
+
+#cemuPath
+{
+    grid-area:cemu;
+    max-width: 800px;
+    max-height: 800px;
+}
+#SDPath
+{
+    grid-area:sd;
+    max-width: 800px;
+    max-height: 800px;
+}
+#thinner{
+    width: 600px;
+    margin-left: 100px;
+}
+.inst{
+    display: grid;
+    grid-template-columns:0.06fr 1fr 1fr;
+    grid-template-rows:0.1fr 0.3fr 1fr 1fr 0.1fr;
+    /* grid-template-areas:
+    "instDeco instDeco instDeco"
+    "instDeco instHead instHead"
+    "instDeco instSteps instSteps"; */
+    grid-template-areas:
+    "instDeco2 instDeco instDeco"
+    "instDeco2 instHead instHead"
+    "instDeco2 instSteps instSteps"
+    "instDeco2 cemu sd"
+    "instDeco2 navi foot";
+    width: 100vw;
+    height: 100vh;
+}
+
+
+@media screen and (width< 1100px)
+{
+    .inst{
+        display:grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 0.2fr 1fr 0.1fr;
+        grid-template-areas:
+        "instHead"
+        "instSteps"
+        "foot";
+        width: 100vw;
+        height: 100vh;
+    }
+
+    #deco, #deco2{
+        display: none;
+    }
+}
